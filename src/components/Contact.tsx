@@ -6,22 +6,17 @@ const Contact = () => {
     {
       icon: <Github className="w-5 h-5" />,
       label: "GitHub",
-      href: "https://github.com",
+      href: "https://github.com/mayankhk25",
     },
     {
       icon: <Linkedin className="w-5 h-5" />,
       label: "LinkedIn",
-      href: "https://linkedin.com",
-    },
-    {
-      icon: <Twitter className="w-5 h-5" />,
-      label: "Twitter",
-      href: "https://twitter.com",
+      href: "https://www.linkedin.com/in/mayank-hk-6a88ab336/",
     },
     {
       icon: <Mail className="w-5 h-5" />,
       label: "Email",
-      href: "mailto:your.email@example.com",
+      href: "mailto:mayankhk25@gmail.com",
     },
   ];
 
@@ -49,7 +44,7 @@ const Contact = () => {
               <Button
                 size="lg"
                 className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
-                onClick={() => window.location.href = 'mailto:your.email@example.com'}
+                onClick={() => window.location.href = 'mailto:mayankhk25@gmail.com'}
               >
                 <Mail className="mr-2" />
                 Send Email
