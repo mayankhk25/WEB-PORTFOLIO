@@ -28,6 +28,7 @@ const Navigation = () => {
     { label: "About", id: "about" },
     { label: "Projects", id: "projects" },
     { label: "Skills", id: "skills" },
+    { label: "Certifications", id: "certifications" },
     { label: "Contact", id: "contact" },
   ];
 

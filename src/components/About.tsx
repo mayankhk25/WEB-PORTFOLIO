@@ -40,14 +40,15 @@ const About = () => {
               My Journey
             </h3>
             <p className="text-foreground/80 leading-relaxed">
-              I'm a passionate developer with a deep fascination for creating solutions that
-              make a real impact. My journey began with curiosity about how we can build
-              better digital experiences, leading me to explore the fascinating worlds of
-              modern web development and design.
+              I'm a passionate AI & Data Science student at Global Academy of Technology,
+              currently in my V semester. My journey began with curiosity about how machines
+              can learn and adapt, leading me to explore the fascinating worlds of AI, data
+              analytics, and full-stack development.
             </p>
             <p className="text-foreground/80 leading-relaxed mt-4">
-              Today, I specialize in building end-to-end applications that leverage cutting-edge
-              technologies to solve complex problems and create meaningful user experiences.
+              Today, I specialize in building intelligent applications using MERN stack,
+              working with big data technologies like Apache Spark, and creating data-driven
+              solutions powered by GenAI and machine learning.
             </p>
           </div>
 
@@ -80,8 +81,9 @@ const About = () => {
 
         <div className="glass-card glass-hover p-8 text-center">
           <p className="text-foreground/80 text-lg">
-            When I'm not coding, you'll find me exploring new technologies, contributing to
-            open-source projects, or sharing knowledge with the developer community.
+            When I'm not coding, you'll find me exploring cutting-edge AI research,
+            participating in data analytics simulations, or enhancing my skills through
+            professional certifications from industry leaders.
           </p>
         </div>
       </div>

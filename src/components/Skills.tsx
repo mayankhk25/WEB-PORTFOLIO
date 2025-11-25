@@ -1,24 +1,24 @@
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Frontend",
+      title: "Frontend Development",
       skills: [
-        "React", "TypeScript", "Next.js", "Tailwind CSS",
-        "Vue.js", "HTML5", "CSS3", "JavaScript"
+        "React", "JavaScript", "TypeScript", "HTML5",
+        "CSS3", "Tailwind CSS", "MERN Stack"
       ],
     },
     {
-      title: "Backend",
+      title: "Backend & Data",
       skills: [
-        "Node.js", "Python", "PostgreSQL", "MongoDB",
-        "Express", "Django", "REST APIs", "GraphQL"
+        "Node.js", "Express", "MongoDB", "Apache Spark",
+        "Python", "Java", "PostgreSQL", "REST APIs"
       ],
     },
     {
-      title: "Tools & Others",
+      title: "AI & Analytics",
       skills: [
-        "Git", "Docker", "AWS", "Firebase",
-        "Figma", "VS Code", "CI/CD", "Jest"
+        "GenAI", "Data Analytics", "Machine Learning",
+        "Cybersecurity", "Data Visualization", "Predictive Modeling"
       ],
     },
   ];

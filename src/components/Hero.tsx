@@ -1,10 +1,11 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Download } from "lucide-react";
+import profilePhoto from "@/assets/profile-photo.jpg";
 
 const Hero = () => {
   const [displayText, setDisplayText] = useState("");
-  const roles = ["Full Stack Developer", "UI/UX Designer", "Problem Solver"];
+  const roles = ["Full Stack Developer", "Data Analytics Enthusiast", "AI & ML Explorer"];
   const [roleIndex, setRoleIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
 
@@ -45,14 +46,16 @@ const Hero = () => {
       <div className="container mx-auto text-center">
         <div className="animate-float mb-8">
           <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-primary to-[hsl(var(--gradient-end))] p-1 animate-glow">
-            <div className="w-full h-full rounded-full bg-background flex items-center justify-center text-6xl font-display font-bold text-gradient">
-              P
-            </div>
+            <img 
+              src={profilePhoto} 
+              alt="Mayank H K" 
+              className="w-full h-full rounded-full object-cover"
+            />
           </div>
         </div>
 
         <h1 className="font-display font-bold text-5xl md:text-7xl mb-4 animate-fade-in">
-          Hi, I'm <span className="text-gradient">Your Name</span>
+          Hi, I'm <span className="text-gradient">Mayank H K</span>
           <span className="inline-block animate-[wave_1s_ease-in-out_infinite] ml-2">👋</span>
         </h1>
 
@@ -67,8 +70,8 @@ const Hero = () => {
         </div>
 
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 animate-fade-in">
-          Passionate about creating beautiful, functional, and user-friendly digital experiences
-          that make a real impact.
+          AI & Data Science student at Global Academy of Technology, passionate about Full Stack 
+          Development, Data Analytics, and building intelligent solutions that make a real impact.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in">
